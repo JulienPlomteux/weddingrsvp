@@ -34,8 +34,8 @@
     "gsap": "^3.15.0",
     "lucide-vue-next": "^1.0.0",
     "motion-v": "^2.2.1",
-    "nodemailer": "^6.10.1",
-    "nuxt": "^4.4.2",
+    "nodemailer": "^9.0.1",
+    "nuxt": "^4.4.8",
     "nuxt-og-image": "^6.4.10",
     "nuxt-schema-org": "^6.0.4",
     "pinia": "^3.0.2",
@@ -59,7 +59,7 @@
     "prettier": "^3.4.2",
     "sharp": "^0.34.0",
     "typescript": "~5.7.3",
-    "vitest": "^3.0.4",
+    "vitest": "^3.2.6",
     "vue-tsc": "^2.2.0"
   }
 }
