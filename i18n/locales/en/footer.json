@@ -1,0 +1,17 @@
+{
+  "footer": {
+    "tagline": "Websites and marketing systems that actually deliver clients, custom, done-for-you, results-focused.",
+    "sections": {
+      "services": "Services",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "links": {
+      "services": ["Website", "Google Ads", "SEO", "Digital marketing", "Lead generation", "Brand identity"],
+      "company": ["About", "Results", "Process", "Contact"],
+      "legal": ["Privacy policy", "Terms of service"]
+    },
+    "rights": "All rights reserved.",
+    "legal_short": "Privacy · Terms"
+  }
+}

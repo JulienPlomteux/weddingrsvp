@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Wedding RSVP, Confirm your attendance",
+    "description": "Confirm your attendance at our wedding."
+  },
+  "nav": {
+    "approach": "Our approach",
+    "services": "Services",
+    "process": "Process",
+    "results": "Results",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Book a call",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "Lead generation, on tap",
+    "headline_pre": "Like Steroids",
+    "headline_accent": "For Lead Gen.",
+    "subline": "Growing an agency pipeline is hard. We make it predictable, less stressful, and a whole lot more profitable.",
+    "cta_primary": "Enter your email and we'll send you some 'magic'…",
+    "cta_secondary": "Do it",
+    "trust": "4.8 stars · 700+ founders served"
+  },
+  "globeSection": {
+    "headline_pre": "Grow 10X",
+    "headline_accent": "Faster, Better, Smarter.",
+    "lede": "We help businesses grow exponentially through AI-powered marketing, predictable lead generation, and systems that turn visitors into paying clients.",
+    "stats": [
+      { "label": "Revenue Generated", "value": "$7.8B+" },
+      { "label": "Size Of Our Platform", "value": "200K+" },
+      { "label": "Our Reach", "value": "136 countries" },
+      { "label": "Battle Tested", "value": "1,067 industries" }
+    ]
+  },
+  "turnLeads": {
+    "eyebrow": "Turn Leads Into Revenue",
+    "headline_pre": "Better leads.",
+    "headline_accent": "Maximum revenue.",
+    "lede": "Our job is to bring you not just more leads, but more of the leads you want most.",
+    "bullets": [
+      "We'll show you which leads are most valuable. By scoring every lead and assigning a quantified value, you'll know which leads are worth your time. Immediately.",
+      "We'll help you close more of the right jobs and cases. Every call, every form, and every chat is automatically scored and analyzed. Our Leads AI tells you which ones are likely to convert and which ones can wait.",
+      "We'll show you what's working. Not only will you immediately see the value of every lead, you'll know how well your team is turning those leads into closed jobs with our AI-powered intake scoring.",
+      "We'll make your marketing deliver more. With every interaction, RevenueMAX learns. It uses the data from Leads AI to spend on what's driving the most value to your business, and spend less on what isn't."
+    ],
+    "cta": "Get More Leads"
+  },
+  "leadsAi": {
+    "eyebrow": "Leads AI",
+    "headline_pre": "A lead is only as good as",
+    "headline_accent": "its quality.",
+    "lede": "The leads that should get your time and attention are the ones that turn into clients and lifetime value. We make sure you know which ones those are through our AI-powered lead scoring technology, Leads AI. It listens, learns, and ranks your leads, so you can focus on the ones that actually grow your business. No more guessing. Just clarity on what's working and where to focus your valuable time.",
+    "bullets": [],
+    "cta": "Book a Meeting"
+  },
+  "callout": {
+    "eyebrow": "Knowledge Is Money",
+    "headline": "You know what's working. We double down on it.",
+    "subline": "",
+    "cta": "Learn More"
+  },
+  "industries": {
+    "eyebrow": "Who We Help",
+    "headline_pre": "The solutions, commitment, and expertise",
+    "headline_accent": "to deliver maximum growth.",
+    "subline": "Choose your industry and let's get started.",
+    "items": {
+      "home": {
+        "name": "Home Services",
+        "subs": ["Electrical", "HVAC", "Landscaping", "Pest Control", "Plumbing", "Roofing"]
+      },
+      "legal": {
+        "name": "Legal",
+        "subs": ["Bankruptcy", "Criminal Defense", "Employment Law", "Estate and Probate", "Family Law", "General Legal", "Immigration", "Personal Injury"]
+      },
+      "franchise": {
+        "name": "Franchise",
+        "subs": []
+      },
+      "medical": {
+        "name": "Medical",
+        "subs": []
+      },
+      "platforms": {
+        "name": "Platforms & Multi-Location",
+        "subs": []
+      },
+      "hospital": {
+        "name": "Hospital & Healthcare Systems",
+        "subs": []
+      }
+    }
+  },
+  "solutionsCarousel": {
+    "eyebrow": "Full-stack solutions",
+    "headline_pre": "Lead generation is only",
+    "headline_accent": "the beginning.",
+    "subline": "Every aspect of your marketing and advertising should work together to bring you the best return on investment.",
+    "items": {
+      "ranking": {
+        "tag": "SEO",
+        "title": "Rank higher for the charges you handle",
+        "desc": "Rank higher on search engines, reach the customers you want most, and turn online searches into new revenue."
+      },
+      "lsa": {
+        "tag": "Local Services Ads",
+        "title": "Local Services Ads",
+        "desc": "Get seen first on Google. Drive calls, trust, and customers from day one with LSA's."
+      },
+      "website": {
+        "tag": "Website",
+        "title": "A website that retains",
+        "desc": "Websites that build trust, drive revenue, and make you the clear choice. Sites designed to convert, built to grow."
+      },
+      "chat": {
+        "tag": "AI Chat",
+        "title": "Be there no matter the hour",
+        "desc": "Never miss an opportunity with 24/7 AI chat that answers questions, books appointments, and converts visitors to clients."
+      },
+      "ads": {
+        "tag": "Advertising",
+        "title": "Smarter advertising. Better cases.",
+        "desc": "AI-powered ads that put you everywhere customers search, driving real revenue, not just leads."
+      },
+      "video": {
+        "tag": "Production",
+        "title": "Showcase your experience",
+        "desc": "Build trust, tell your story, and make your business the clear, unforgettable choice from our award-winning Studios team."
+      }
+    },
+    "learn_more": "Learn More"
+  },
+  "clients": {
+    "eyebrow": "Client work",
+    "headline_pre": "Real clients.",
+    "headline_accent": "Real results.",
+    "subline": "A few of the websites we've delivered for our clients.",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "cta": {
+    "eyebrow": "Get started",
+    "headline_pre": "Ready to talk now?",
+    "headline_accent": "So are we.",
+    "subline": "Tell us about your ultimate goal and we'll help you reach it.",
+    "lede": "By providing a telephone number and submitting this form, you are consenting to be contacted by SMS text message. Message & data rates may apply. You can reply STOP to opt-out of further messaging.",
+    "form": {
+      "name": "Full name",
+      "name_placeholder": "Jane Smith",
+      "email": "Email address",
+      "email_placeholder": "jane{'@'}yourbusiness.com",
+      "phone": "Phone",
+      "phone_placeholder": "(555) 000-0000",
+      "business": "Business type",
+      "business_placeholder": "Choose your industry…",
+      "submit": "Claim my free call",
+      "loading": "Sending…"
+    },
+    "business_types": [
+      "Restaurant / Food service",
+      "Retail / E-commerce",
+      "Medical / Dental / Health",
+      "Real estate",
+      "Legal / Law firm",
+      "Home services (HVAC, plumbing, etc.)",
+      "Fitness / Wellness",
+      "Professional services",
+      "Other"
+    ],
+    "trust_badges": [
+      "No commitment",
+      "Free 30-min call",
+      "Reply within 24h",
+      "Confidentiality guaranteed"
+    ],
+    "success_title": "You're on the list!",
+    "success_desc": "We'll reach out within 24 hours to confirm your strategy call. Check your email for next steps."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title1": "Questions?",
+    "title2": "We have answers.",
+    "sub": "Everything you need to know before working with us.",
+    "items": [
+      {
+        "q": "How fast can we get started?",
+        "a": "Most engagements kick off within 7–10 business days of signing. We use the first week to map your funnel, plug into your CRM and analytics, and ship the first creative tests so you have data flowing in early."
+      },
+      {
+        "q": "Is there a minimum contract?",
+        "a": "We work in 90-day cycles. That's the realistic window to learn, optimize and prove ROI on a paid + SEO motion. After the first cycle we move month-to-month — no auto-renew traps."
+      },
+      {
+        "q": "Who actually does the work?",
+        "a": "A dedicated senior strategist, paid media specialist and designer. No interns, no offshore handoffs. You'll know everyone on your account by name and have a single Slack channel for the whole team."
+      },
+      {
+        "q": "How is pricing structured?",
+        "a": "Flat monthly retainer based on scope — not a percentage of ad spend. Ad budgets stay on your card, billed directly to Google/Meta. We never mark up media."
+      },
+      {
+        "q": "Do I keep ownership of the accounts?",
+        "a": "Always. Ad accounts, GA4, Search Console, CRM, domain, website code — everything stays in your name. If you ever leave, you walk out with everything intact."
+      },
+      {
+        "q": "What if I already have an agency or in-house team?",
+        "a": "We work alongside both. Many of our clients use us for paid acquisition while their internal team handles brand and content. We'll scope where we add the most leverage and stay out of the rest."
+      },
+      {
+        "q": "What kind of reporting do I get?",
+        "a": "A live dashboard you can open anytime, a written weekly recap, and a 45-minute strategy call every two weeks. Reporting focuses on revenue and qualified leads — not vanity metrics."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Websites and marketing systems that actually deliver clients, custom, done-for-you, results-focused.",
+    "sections": {
+      "services": "Services",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "links": {
+      "services": ["Website", "Google Ads", "SEO", "Digital marketing", "Lead generation", "Brand identity"],
+      "company": ["About", "Results", "Process", "Contact"],
+      "legal": ["Privacy policy", "Terms of service"]
+    },
+    "rights": "All rights reserved.",
+    "legal_short": "Privacy · Terms"
+  }
+}

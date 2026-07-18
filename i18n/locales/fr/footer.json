@@ -1,0 +1,17 @@
+{
+  "footer": {
+    "tagline": "Sites web et systèmes marketing qui livrent des clients, sur mesure, clé en main, axés résultats.",
+    "sections": {
+      "services": "Services",
+      "company": "Compagnie",
+      "legal": "Légal"
+    },
+    "links": {
+      "services": ["Site web", "Google Ads", "SEO", "Marketing numérique", "Génération de leads", "Identité de marque"],
+      "company": ["À propos", "Résultats", "Processus", "Contact"],
+      "legal": ["Politique de confidentialité", "Conditions d'utilisation"]
+    },
+    "rights": "Tous droits réservés.",
+    "legal_short": "Confidentialité · Conditions"
+  }
+}

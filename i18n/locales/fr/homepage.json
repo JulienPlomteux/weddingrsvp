@@ -1,0 +1,190 @@
+{
+  "hero": {
+    "badge": "Prospection, à la demande",
+    "headline_pre": "Comme des stéroïdes",
+    "headline_accent": "pour la prospection.",
+    "subline": "Faire croître le pipeline d'une agence, c'est difficile. On le rend prévisible, moins stressant, et beaucoup plus rentable.",
+    "cta_primary": "Entrez votre courriel et on vous envoie un peu de « magie »…",
+    "cta_secondary": "Go",
+    "trust": "4,8 étoiles · 700+ fondateurs servis"
+  },
+  "globeSection": {
+    "headline_pre": "Grow 10X",
+    "headline_accent": "Faster, Better, Smarter.",
+    "lede": "On aide les entreprises à croître de façon exponentielle grâce à un marketing alimenté par l'IA, une génération de leads prévisible et des systèmes qui convertissent les visiteurs en clients payants.",
+    "stats": [
+      { "label": "Revenus générés", "value": "7,8 M$+" },
+      { "label": "Taille de notre plateforme", "value": "200K+" },
+      { "label": "Notre portée", "value": "136 pays" },
+      { "label": "Secteurs testés", "value": "1 067" }
+    ]
+  },
+  "turnLeads": {
+    "eyebrow": "Transformez vos leads en revenus",
+    "headline_pre": "De meilleurs leads.",
+    "headline_accent": "Des revenus maximaux.",
+    "lede": "Notre travail : vous apporter non seulement plus de leads, mais surtout plus de leads que vous voulez vraiment.",
+    "bullets": [
+      "On vous montre quels leads ont le plus de valeur. En notant chaque lead et en lui attribuant une valeur quantifiée, vous savez immédiatement lesquels méritent votre temps.",
+      "On vous aide à conclure plus des bons mandats. Chaque appel, chaque formulaire et chaque conversation est automatiquement noté et analysé. Notre Leads IA vous indique lesquels sont susceptibles de convertir et lesquels peuvent attendre.",
+      "On vous montre ce qui fonctionne. Vous voyez immédiatement la valeur de chaque lead, et vous savez à quel point votre équipe transforme ces leads en mandats conclus grâce à notre notation des prises de contact alimentée par l'IA.",
+      "On rend votre marketing plus performant. À chaque interaction, RevenueMAX apprend. Il utilise les données de Leads IA pour investir dans ce qui apporte le plus de valeur à votre entreprise, et moins dans ce qui n'en apporte pas."
+    ],
+    "cta": "Obtenir plus de leads"
+  },
+  "leadsAi": {
+    "eyebrow": "Leads IA",
+    "headline_pre": "Un lead ne vaut",
+    "headline_accent": "que sa qualité.",
+    "lede": "Les leads qui méritent votre temps et votre attention sont ceux qui se transforment en clients et en valeur à long terme. On s'assure que vous savez lesquels grâce à notre technologie de notation des leads alimentée par l'IA, Leads IA. Elle écoute, apprend et classe vos leads pour que vous puissiez vous concentrer sur ceux qui font vraiment grandir votre entreprise. Plus de devinettes. Juste de la clarté sur ce qui fonctionne et où concentrer votre temps précieux.",
+    "bullets": [],
+    "cta": "Réserver un appel"
+  },
+  "callout": {
+    "eyebrow": "Le savoir, c'est de l'argent",
+    "headline": "Vous savez ce qui fonctionne. Nous misons gros dessus.",
+    "subline": "",
+    "cta": "En savoir plus"
+  },
+  "industries": {
+    "eyebrow": "Qui nous aidons",
+    "headline_pre": "Les solutions, l'engagement et l'expertise",
+    "headline_accent": "pour livrer une croissance maximale.",
+    "subline": "Choisissez votre secteur et démarrons.",
+    "items": {
+      "home": {
+        "name": "Services à domicile",
+        "subs": ["Électricité", "CVAC", "Aménagement paysager", "Extermination", "Plomberie", "Toiture"]
+      },
+      "legal": {
+        "name": "Juridique",
+        "subs": ["Faillite", "Défense criminelle", "Droit du travail", "Successions et homologation", "Droit familial", "Droit général", "Immigration", "Dommages corporels"]
+      },
+      "franchise": { "name": "Franchises", "subs": [] },
+      "medical": { "name": "Médical", "subs": [] },
+      "platforms": { "name": "Plateformes & multi-emplacements", "subs": [] },
+      "hospital": { "name": "Hôpitaux & systèmes de santé", "subs": [] }
+    }
+  },
+  "solutionsCarousel": {
+    "eyebrow": "Solutions complètes",
+    "headline_pre": "La génération de leads",
+    "headline_accent": "n'est que le début.",
+    "subline": "Chaque facette de votre marketing et de votre publicité devrait travailler ensemble pour vous offrir le meilleur retour sur investissement.",
+    "items": {
+      "ranking": {
+        "tag": "SEO",
+        "title": "Mieux classé pour les services que vous offrez",
+        "desc": "Classez-vous plus haut sur les moteurs de recherche, rejoignez les clients que vous voulez le plus, et transformez les recherches en ligne en nouveaux revenus."
+      },
+      "lsa": {
+        "tag": "Local Services Ads",
+        "title": "Annonces de services locaux",
+        "desc": "Soyez vu en premier sur Google. Générez des appels, de la confiance et des clients dès le premier jour avec les LSA."
+      },
+      "website": {
+        "tag": "Site web",
+        "title": "Un site web qui retient",
+        "desc": "Des sites web qui bâtissent la confiance, génèrent des revenus, et font de vous le choix évident. Conçus pour convertir, bâtis pour grandir."
+      },
+      "chat": {
+        "tag": "Chat IA",
+        "title": "Présent à toute heure",
+        "desc": "Ne manquez jamais une occasion grâce au chat IA 24/7 qui répond aux questions, prend les rendez-vous et convertit les visiteurs en clients."
+      },
+      "ads": {
+        "tag": "Publicité",
+        "title": "Une publicité plus intelligente. De meilleurs dossiers.",
+        "desc": "Des publicités alimentées par l'IA qui vous placent partout où les clients cherchent, pour de vrais revenus, pas seulement des leads."
+      },
+      "video": {
+        "tag": "Production",
+        "title": "Mettez votre expertise en valeur",
+        "desc": "Bâtissez la confiance, racontez votre histoire et faites de votre entreprise le choix clair et inoubliable, par notre équipe Studios primée."
+      }
+    },
+    "learn_more": "En savoir plus"
+  },
+  "clients": {
+    "eyebrow": "Cas clients",
+    "headline_pre": "Vrais clients.",
+    "headline_accent": "Vrais résultats.",
+    "subline": "Voici quelques sites que nous avons livrés pour nos clients.",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
+  "cta": {
+    "eyebrow": "Commençons",
+    "headline_pre": "Prêt à parler maintenant ?",
+    "headline_accent": "Nous aussi.",
+    "subline": "Parlez-nous de votre objectif ultime et on vous aide à l'atteindre.",
+    "lede": "En fournissant un numéro de téléphone et en soumettant ce formulaire, vous consentez à être contacté par message texte SMS. Des frais de messagerie et de données peuvent s'appliquer. Vous pouvez répondre STOP pour vous désabonner.",
+    "form": {
+      "name": "Nom complet",
+      "name_placeholder": "Marie Tremblay",
+      "email": "Adresse courriel",
+      "email_placeholder": "marie{'@'}votreentreprise.com",
+      "phone": "Téléphone",
+      "phone_placeholder": "(514) 000-0000",
+      "business": "Type d'entreprise",
+      "business_placeholder": "Choisir votre secteur…",
+      "submit": "Réserver mon appel gratuit",
+      "loading": "Envoi en cours…"
+    },
+    "business_types": [
+      "Restaurant / restauration",
+      "Commerce / e-commerce",
+      "Médical / dentaire / santé",
+      "Immobilier",
+      "Juridique / cabinet d'avocats",
+      "Services à domicile (CVAC, plomberie, etc.)",
+      "Conditionnement physique / bien-être",
+      "Services professionnels",
+      "Autre"
+    ],
+    "trust_badges": [
+      "Sans engagement",
+      "Appel gratuit de 30 min",
+      "Réponse sous 24 h",
+      "Confidentialité garantie"
+    ],
+    "success_title": "C'est noté !",
+    "success_desc": "Nous vous contacterons d'ici 24 heures pour confirmer votre appel stratégique. Vérifiez vos courriels."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title1": "Des questions ?",
+    "title2": "On a les réponses.",
+    "sub": "Tout ce que vous devez savoir avant de travailler avec nous.",
+    "items": [
+      {
+        "q": "En combien de temps peut-on démarrer ?",
+        "a": "La majorité des mandats démarrent dans les 7 à 10 jours ouvrables après la signature. La première semaine sert à cartographier votre funnel, brancher votre CRM et vos outils d'analyse, et lancer les premiers tests créatifs pour avoir des données rapidement."
+      },
+      {
+        "q": "Y a-t-il un contrat minimum ?",
+        "a": "On travaille par cycles de 90 jours. C'est la fenêtre réaliste pour apprendre, optimiser et prouver le ROI d'une stratégie payante et SEO. Après le premier cycle, on passe au mois-à-mois — sans piège de renouvellement automatique."
+      },
+      {
+        "q": "Qui fait réellement le travail ?",
+        "a": "Un stratège senior, un spécialiste en média payant et un designer dédiés. Pas de stagiaires, pas de sous-traitance offshore. Vous connaissez chaque membre de votre équipe et un seul canal Slack regroupe tout le monde."
+      },
+      {
+        "q": "Comment se structure la tarification ?",
+        "a": "Honoraires mensuels fixes basés sur la portée — jamais un pourcentage du budget publicitaire. Les budgets média restent sur votre carte, facturés directement par Google et Meta. On ne facture aucune commission sur le média."
+      },
+      {
+        "q": "Est-ce que je garde la propriété des comptes ?",
+        "a": "Toujours. Comptes publicitaires, GA4, Search Console, CRM, domaine, code du site — tout reste à votre nom. Si jamais vous partez, vous repartez avec l'ensemble intact."
+      },
+      {
+        "q": "Et si j'ai déjà une agence ou une équipe interne ?",
+        "a": "On travaille avec les deux. Plusieurs clients nous confient l'acquisition payante pendant que leur équipe interne gère le contenu et la marque. On cible où on ajoute le plus de valeur et on laisse le reste tranquille."
+      },
+      {
+        "q": "Quel type de reporting est-ce que je reçois ?",
+        "a": "Un tableau de bord en direct accessible à tout moment, un récapitulatif écrit chaque semaine et un appel stratégique de 45 minutes aux deux semaines. Le reporting est axé revenus et leads qualifiés — pas de métriques de vanité."
+      }
+    ]
+  }
+}

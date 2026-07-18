@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+/* Custom dark-mode variant using class strategy */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ─── Design tokens ───────────────────────────────────────────── */
+@theme {
+  /* Surfaces */
+  --color-mp-paper: #ffffff;
+  --color-mp-paper-alt: #f7f8fa;
+  --color-mp-ink: #0f172a;
+  --color-mp-ink-soft: #475569;
+  --color-mp-ink-mute: #94a3b8;
+
+  /* Brand — anchored to logo (#FFAA07) */
+  --color-mp-amber: #ffaa07;
+  --color-mp-amber-dark: #d98c00;
+  --color-mp-amber-soft: #fff4dc;
+
+  /* Dark surface for emphasis sections */
+  --color-mp-navy: #0a1f3a;
+  --color-mp-navy-soft: #14304f;
+
+  /* Borders / dividers */
+  --color-mp-border: #e6e8ec;
+  --color-mp-border-soft: #f0f2f6;
+
+  /* Backwards-compat aliases (used by lingering classes) */
+  --color-em-chalk: #f7f8fa;
+  --color-em-coal: #0f172a;
+  --color-em-iron: #0a1f3a;
+  --color-em-mid: #475569;
+  --color-em-cedar: #ffaa07;
+  --color-em-cedar-light: #ffbb3a;
+  --color-em-amethyst: #ffaa07;
+  --color-em-jade: #15a36b;
+  --color-em-teal: #0a1f3a;
+  --color-em-teal-light: #14304f;
+  --color-em-accent: #ffaa07;
+  --color-em-accent-light: #ffbb3a;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Fraunces', 'Inter', Georgia, serif;
+}
+
+/* ─── Global base ─────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-mp-paper);
+  color: var(--color-mp-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body {
+  background-color: var(--color-mp-navy);
+  color: var(--color-mp-paper);
+}
+
+/* Section helper: ensure each section spans most of the viewport,
+   leaving the next section's headline visible below the fold. */
+.mp-section {
+  min-height: 85vh;
+  padding-block: clamp(4rem, 8vh, 6rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .mp-section { min-height: 75vh; }
+}
+
+/* ─── Buttons ─────────────────────────────────────────────────── */
+.mp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+.mp-btn:hover { transform: translateY(-1px); }
+
+.mp-btn-primary {
+  background-color: var(--color-mp-amber);
+  color: var(--color-mp-ink);
+  box-shadow: 0 6px 20px rgba(255, 170, 7, 0.25);
+}
+.mp-btn-primary:hover {
+  background-color: var(--color-mp-amber-dark);
+  box-shadow: 0 8px 24px rgba(255, 170, 7, 0.35);
+}
+
+.mp-btn-secondary {
+  background-color: transparent;
+  color: var(--color-mp-ink);
+  border: 1px solid var(--color-mp-border);
+}
+.mp-btn-secondary:hover {
+  background-color: var(--color-mp-paper-alt);
+}
+
+.mp-btn-on-dark {
+  background-color: var(--color-mp-paper);
+  color: var(--color-mp-ink);
+}
+.mp-btn-on-dark:hover {
+  background-color: var(--color-mp-amber);
+}
+
+/* Sun/Moon theme toggle ─────────────────────────────────────── */
+.theme-toggle-icon {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+}
+.theme-toggle-sun { opacity: 1; transform: rotate(0deg) scale(1); }
+.dark .theme-toggle-sun { opacity: 0; transform: rotate(90deg) scale(0.5); }
+.theme-toggle-moon { opacity: 0; transform: rotate(-90deg) scale(0.5); }
+.dark .theme-toggle-moon { opacity: 1; transform: rotate(0deg) scale(1); }
+
+/* Subtle scroll-reveal */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fade-up 0.6s ease-out forwards; }
+
+/* ─── Floating / drifting orbs (decorative backgrounds) ───────── */
+@keyframes mp-float-slow {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50%      { transform: translate3d(2%, -3%, 0) scale(1.04); }
+}
+@keyframes mp-float-slow-alt {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50%      { transform: translate3d(-3%, 2%, 0) scale(1.06); }
+}
+.mp-float        { animation: mp-float-slow 12s ease-in-out infinite; }
+.mp-float-alt    { animation: mp-float-slow-alt 14s ease-in-out infinite; }
+
+/* Animated conic-gradient ring (used on CTA card border accents) */
+@keyframes mp-spin-slow {
+  to { transform: rotate(360deg); }
+}
+.mp-spin-slow { animation: mp-spin-slow 22s linear infinite; }
+
+/* Marquee shimmer line (eyebrow accents) */
+@keyframes mp-shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.mp-eyebrow-shine {
+  background: linear-gradient(90deg,
+    var(--color-mp-amber-dark) 0%,
+    #ffe9b3 45%,
+    var(--color-mp-amber-dark) 55%,
+    var(--color-mp-amber-dark) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  animation: mp-shimmer 4.5s linear infinite;
+}
+
+/* Hover lift utility */
+.mp-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s ease;
+}
+.mp-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -16px rgba(15, 23, 42, 0.25);
+}
+
+/* Underline-on-hover for inline links */
+.mp-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0% 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1.5px;
+  transition: background-size 0.4s ease;
+}
+.mp-underline:hover { background-size: 100% 1.5px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mp-float, .mp-float-alt, .mp-spin-slow, .mp-eyebrow-shine {
+    animation: none !important;
+  }
+  .mp-lift:hover { transform: none; }
+}
+
+/* Display headings: use Fraunces serif for a Scorpion-style look */
+.font-display {
+  font-family: var(--font-display);
+  font-feature-settings: 'ss01' on;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+/* Subtle dotted divider used between light/dark transitions */
+.mp-fade-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-mp-border), transparent);
+}
